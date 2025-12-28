@@ -1,0 +1,126 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+
+body{
+    background: cornflowerblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.container{
+    width: 550px;
+    background: #fff;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding-top: 20px;
+}
+
+.h1-wrap{
+    display: flex;
+    align-items: center;
+    width: 200px;
+    gap: 10px;
+}
+
+.h1-wrap img{
+    width: 50px;
+}
+
+.input{
+    width: 450px;
+    height: 50px;
+    border-top-left-radius: 30px;
+    border-bottom-left-radius: 30px;
+    border: none;
+    background: rgb(236, 234, 234);
+    padding-left: 18px;
+   text-decoration: none;
+}
+
+form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn{
+    /* display: flex; */
+    /* align-items: center; */
+    /* justify-content: center; */
+    border-radius: 100%;
+    border: none; 
+    width: 50px;
+    height: 50px;
+    margin-left: -25px;
+   background: rgb(10, 193, 10);
+}
+
+.btn img{
+    width: 30px;
+    height: 50px;
+}
+
+.p{
+    
+  display: none;
+  margin-top: 10px;
+  font-weight: bold;
+  color: rgb(10, 193, 10);
+}
+
+ul{
+    list-style-type: none;
+   
+    padding: 10px;
+}
+
+li{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 470px;
+    height: 45px;
+    background: #edeef0;
+    border-radius: 3px;
+    margin-bottom: 10px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+li .actions {
+display: flex;
+gap: 8px;
+}
+
+li button{
+border: none;
+background: none;
+cursor: pointer;
+}
+
+.done{
+    text-decoration: line-through;
+    color: gray;
+    opacity: 0.7;
+}
+
+.donebtn{
+    margin-right: -350px;
+}
+.dltMesssage{
+ 
+      display: none;
+  margin-top: 10px;
+  font-weight: bold;
+  color: rgb(10, 193, 10);
+}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="h1-wrap">
+            <h1>ToDo List</h1>
+            <img src="./Notebook Animated Icon _ Free education Animated Icon.jpeg" alt="TO do icon">
+        </div>
+        <form class="form">
+            <input class=" input" type="text" placeholder="Add your task" maxlength="30">
+            <button class="btn"> <img src="./add_2_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg" alt=""> </button>
+        </form>
+
+        <p class="p"> Todo item Created Succesfully.</p>
+        <ul class="list">
+
+        </ul>
+
+        
+    </div>
+
+
+
+    <script>
+      let form = document.querySelector(".form")
+      let input = document.querySelector(".input")
+      let list = document.querySelector(".list")
+      let message = document.querySelector(".p")
+
+    form.addEventListener("submit",(event)=>{
+        event.preventDefault();
+        let trimmed = input.value.trim();
+        if(trimmed==="") return;
+
+        if (list.children.length>=6){
+            alert("You can add only 6 tasks");
+            return;
+        }
+
+        let li = document.createElement("li");
+        li.textContent = trimmed;
+        let actions = document.createElement("div");
+        actions.classList.add("actions");
+        let donebtn = document.createElement("button");
+        donebtn.type="button";
+        donebtn.classList.add("donebtn");
+        donebtn.textContent = "✅";
+        donebtn.addEventListener("click", () =>{
+            li.classList.toggle("done");
+        })
+
+        li.appendChild(donebtn);
+
+
+        let deleterBTN = document.createElement('button');
+        deleterBTN.type="button";
+        deleterBTN.classList.add('delele-btn');
+        deleterBTN.textContent = "🗑️";
+        deleterBTN.addEventListener("click", () => {
+            li.remove();
+            // message.textContent = "Task deleted!";
+            // message.style.display= "block";
+            // setTimeout(()=>{
+            //     message.style.display= "none", 2000
+            // })
+        })
+        li.appendChild(deleterBTN);
+        list.appendChild(li);
+
+      
+        message.style.display = "block";
+
+        setTimeout(()=> {
+            message.style.display="none";
+        }, 2000);
+    });
+      
+      
+    </script>
+</body>
+
+</html>
